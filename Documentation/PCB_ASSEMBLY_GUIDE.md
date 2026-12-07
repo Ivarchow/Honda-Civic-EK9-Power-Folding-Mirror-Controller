@@ -104,6 +104,4 @@ Before closing the enclosure, check the wiring again and make sure there are no 
 
 The following video demonstrates the controller in operation:
 
-<video controls src="../Images/step11.mp4">
-  Your browser does not support HTML video. [Open the operation video](../Images/step11.mp4).
-</video>
+[Watch the controller operation video](../Images/step11.mp4)
