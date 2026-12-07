@@ -63,6 +63,8 @@ The hardware files and assembly guide are available in this repository. Review t
 - **Hardware designs** in `Hardware/` are licensed under the CERN Open Hardware Licence Version 2 - Strongly Reciprocal (CERN-OHL-S-2.0). See [`Hardware/LICENSE`](Hardware/LICENSE).
 - **Documentation**, including this README and the assembly guides, is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0), where applicable. See [`Documentation/LICENSE`](Documentation/LICENSE).
 
+Under CERN-OHL-S-2.0, if you modify the covered hardware design and distribute the modified design or a product based on it, you must make the corresponding complete source available under the same or a compatible license and provide recipients with the source or its location, as applicable. The license also requires retaining its notices and identifying modifications. Private modifications that are not distributed do not, by themselves, require publication. See [`Hardware/LICENSE`](Hardware/LICENSE) for the full terms.
+
 ## Disclaimer
 
 This is a DIY automotive electronics project. Incorrect wiring or installation can damage vehicle components. Disconnect power during assembly, verify polarity and connections before testing, and use appropriate electrical protection for the installation.
